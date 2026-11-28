@@ -12,9 +12,7 @@ env:
 
 jobs:
 
-  # ----------------------
-  # 1️⃣ Testing Stage
-  # ----------------------
+ 
   test:
     runs-on: ubuntu-latest
 
@@ -40,9 +38,7 @@ jobs:
         run: |
           pkill node || true
 
-  # ----------------------
-  # 2️⃣ Build Stage
-  # ----------------------
+ 
   build:
     needs: test
     runs-on: ubuntu-latest
@@ -71,9 +67,7 @@ jobs:
           docker push ${{ secrets.DOCKER_USERNAME }}/$IMAGE_NAME:latest
           docker push ${{ secrets.DOCKER_USERNAME }}/$IMAGE_NAME:${{ github.sha }}
 
-  # ----------------------
-  # 3️⃣ Deploy Stage
-  # ----------------------
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
