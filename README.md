@@ -6,7 +6,6 @@
 > **Institution:** Jawaharlal Nehru New College of Engineering (JNNCE), Shivamogga  
 > **Affiliation:** Visvesvaraya Technological University (VTU), Belagavi  
 > **Guide:** Mr. Prashant Ankalkoti (Assistant Professor)  
-> **Reference Repository:** [mchandhan/github-actions](https://github.com/mchandhan/github-actions)
 
 ---
 
